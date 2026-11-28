@@ -1,0 +1,3 @@
+Booking_ID,Station,Guest_Name,Mobile,Room_Type,Room_No,Duration_Hrs,Checkin_Date,Total_Bill
+RR-12A,New Delhi,Aarav Sharma,9876543210,AC,R-05,10,14/10/2026,1000
+RR-34B,Varanasi,Sunita Gupta,9812345678,Non-AC,R-12,8,18/10/2026,400

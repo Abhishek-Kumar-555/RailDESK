@@ -1,0 +1,6 @@
+PNR,Name,Age,Gender,Mobile,From,To,Train,Coach,Seat,Date,Fare
+39B,Ramesh,19,Male,9876543210,Hardoi,Delhi,Vande Bharat Express,1st AC,S-25,12/06/2029,2000
+29A,Kamesh,43,Male,9812345678,Varanasi,Mumbai,Rajdhani Express,2nd AC,S-53,04/08/2027,2000
+88K,Ramu Katiyar,37,Male,4752268268,Jaipur,Pune,Amrit Bharat Express,1st AC,S-38,10/10/2026,3000
+21H,Ramu,46,Male,4461456764,Jaipur,Pune,Amrit Bharat Express,Sleeper,S-37,10/10/2026,500
+14H,Payal,24,Female,6484126195,Unnao,Kanpur,Rajdhani Express,2nd AC,S-43,11/10/2026,2000
